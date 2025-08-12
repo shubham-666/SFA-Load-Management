@@ -1,23 +1,17 @@
-Nice catch — your README was showing as plain/unstructured because there were stray/mismatched code fences and extra backticks that turned large parts into a single code block. I cleaned everything up and fixed the Markdown so it will render properly on GitHub.
-
-Copy **this** entire file into your `README.md` (overwrite the broken one). It should render correctly:
-
-```markdown
 # 🚚 SFA Load Request & Assignment Module
 
 <p>
 <img src="https://img.shields.io/badge/Frontend-Angular-red?logo=angular" alt="Angular">
 <img src="https://img.shields.io/badge/Backend-NodeJS-green?logo=node.js" alt="Node.js">
 <img src="https://img.shields.io/badge/Database-Supabase-lightgreen?logo=supabase" alt="Supabase">
+
 </p>
 
-**Hosted On**  
-- **Frontend:** Vercel  
-- **Backend:** Node.js APIs  
+**Hosted on** 
+ **Frontend-> Varcel**
+**& Backend-> APIs**
 
-**Live Demo:** https://sfa-load-management.vercel.app/login
-
----
+Click here for Live-[Demo](https://sfa-load-management.vercel.app/login)
 
 ## 📖 Overview
 The **SFA Load Request & Assignment Module** is part of the Sales Force Automation (SFA) system.  
