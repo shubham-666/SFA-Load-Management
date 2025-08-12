@@ -117,16 +117,12 @@ npm run dev    # or 'node index.js' / 'nodemon' per your setup
 
 ```mermaid
 flowchart TD
-  A[LSR: Create Load Request] --> B[System: Generate Recommended Load]
-  B --> C[LSR: Drill-down & Buffer Adjust]
-  C --> D[Submit Request]
-  D --> E[Officer: Depot-wise Approval View]
-  E --> F[Officer: Adjust Approved Qty & Assign Truck]
-  F --> G[System: Generate Load Sheet & Pick List]
-  G --> H[Forklift Operator: Log Shipped Qty & Times]
-  H --> I[Discrepancy Handling (if any)]
-  I --> J[Stock Auto-Deduction]
-  J --> K[Reconciliation Report]
+    A[Start] --> B[Request Load]
+    B --> C[Review Request]
+    C --> D[Approval]
+    D --> E[Discrepancy Handling (if any)]
+    E --> F[Final Confirmation]
+
 ```
 
 > **Note:** If your repo or organization does not render Mermaid diagrams, GitHub may require enabling it in Settings or you can export the diagram as an image and include it in the README.
