@@ -117,11 +117,11 @@ npm run dev    # or 'node index.js' / 'nodemon' per your setup
 
 ```mermaid
 flowchart TD
-    A[Start] --> B[Request Load]
-    B --> C[Review Request]
-    C --> D[Approval]
-    D --> E[Discrepancy Handling (if any)]
-    E --> F[Final Confirmation]
+    A[Start] --> B["Request Load"]
+    B --> C["Review Request"]
+    C --> D["Approval"]
+    D --> E["Discrepancy Handling (if any)"]
+    E --> F["Final Confirmation"]
 
 ```
 
