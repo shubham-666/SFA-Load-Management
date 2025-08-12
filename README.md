@@ -161,51 +161,6 @@ Made with ❤️ by **Shubham Tiwari**
 
 ```
 
----
-
-Database ER
-erDiagram
-    LSR {
-        int LSR_ID PK
-        string Name
-    }
-
-    LoadRequest {
-        int Request_ID PK
-        int LSR_ID FK
-        int Truck_ID FK
-        date Journey_Date
-        decimal Buffer_Adjustment
-        string Status
-    }
-
-    LoadRequestLine {
-        int Line_ID PK
-        int Request_ID FK
-        int SKU_ID FK
-        int Requested_Qty
-        int Approved_Qty
-        int Shipped_Qty
-    }
-
-    SKU {
-        int SKU_ID PK
-        string Brand
-        string Product_Name
-        string Pack_Size
-    }
-
-    Truck {
-        int Truck_ID PK
-        string Truck_No
-        int Capacity
-        string Status
-    }
-
-    LoadRequest ||--o{ LoadRequestLine : contains
-    LSR ||--o{ LoadRequest : makes
-    SKU ||--o{ LoadRequestLine : "includes"
-    Truck ||--o{ LoadRequest : assigned
 
 
 
